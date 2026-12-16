@@ -1,0 +1,53 @@
+
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 6,
+
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/window"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "cpu",
+        "memory",
+        "pulseaudio",
+        "network",
+        "battery",
+        "tray"
+    ],
+"clock": {
+    "timezone": "Europe/Moscow",
+    "format": "  {:%H:%M:%S  %d.%m.%Y}",
+    "tooltip": true,
+    "tooltip-format": "<big>{:%A, %d %B %Y}</big>",
+    "interval": 1
+},
+    "cpu": {
+        "format": "CPU {usage}%"
+    },
+
+    "memory": {
+        "format": "RAM {percentage}%"
+    },
+
+    "pulseaudio": {
+        "format": "VOL {volume}%"
+    },
+
+    "network": {
+        "format-wifi": "Wi-Fi {essid}",
+        "format-ethernet": "LAN",
+        "format-disconnected": "Offline"
+    },
+
+    "battery": {
+        "format": "{capacity}%"
+    }
+}
