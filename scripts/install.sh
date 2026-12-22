@@ -26,8 +26,8 @@ pkg install  -r myrepo15  -y  $i
 done
 }
 
-if [ "15.1-STABLE" = "$(uname -r)"  ] || [ "15.1-RELEASE" = "$(uname -r)"  ] ; then
-    install_15
+if [ "15.1-STABLE" = "$(uname -r)"  ] || [ "16.0-CURRENT" = "$(uname -r)"  ] ; then
+    install_16
     echo "install packages freebsd 15"
 else
     install_16
